@@ -1,4 +1,4 @@
-import tailwindcss from 'tailwindcss';
+import tailwindcss from '@tailwindcss/postcss';
 
 /** @type {import('postcss').Plugin[]} */
 const plugins = [
